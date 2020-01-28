@@ -1,6 +1,6 @@
 It supports both **Gql** response And **Rest** response. You have their respective Activities to change their responses
 
-**Add Fake REST response**
+### Add Fake REST response
 
 `class Name: AddRestResponseActivity.kt`
 
@@ -11,7 +11,7 @@ It supports both **Gql** response And **Rest** response. You have their respecti
 <img src = "https://github.com/rahul-lohra/GqlDeveloperApp/blob/master/pics/add_rest_api_empty.png" width="300" height="500">
 <img src = "https://github.com/rahul-lohra/GqlDeveloperApp/blob/master/pics/add_rest_api_filled.png" width="300" height="500">
 
-**Add Fake Gql response**
+## Add Fake Gql response
 
 `class Name: AddGqlActivity.kt`
 1. From the main screen of this library. Go to menu choose `add Gql record` (same as above just choose another option)
