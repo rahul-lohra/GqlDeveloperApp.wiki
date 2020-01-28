@@ -8,8 +8,8 @@ It supports both **Gql** response And **Rest** response. You have their respecti
 <img src = "https://github.com/rahul-lohra/GqlDeveloperApp/blob/master/pics/options_home.png" width="300" height="300">
 
 2. From the Add Rest Response Ui. Fill all the details and hit save. Done !!
-<img src = "https://github.com/rahul-lohra/GqlDeveloperApp/blob/master/pics/add_rest_api_empty.png" width="300" height="300">
-<img src = "https://github.com/rahul-lohra/GqlDeveloperApp/blob/master/pics/add_rest_api_filled.png" width="300" height="300">
+<img src = "https://github.com/rahul-lohra/GqlDeveloperApp/blob/master/pics/add_rest_api_empty.png" width="300" height="500">
+<img src = "https://github.com/rahul-lohra/GqlDeveloperApp/blob/master/pics/add_rest_api_filled.png" width="300" height="500">
 
 **Add Fake Gql response**
 
