@@ -18,3 +18,15 @@ android{
     
 implementation ('com.rahullohra.fakeresponse:fakeresponse:$latestVersion')
 ```
+
+#### Launch FakeResponseActivity:
+```
+     try {
+            val actionName = context.applicationContext.packageName + ".fakeresponse.gqlTesting"
+            val intent = Intent(actionName).addCategory(Intent.CATEGORY_DEFAULT)
+            context.startActivity(intent)
+        } catch (ex: Exception) {
+            ex.printStackTrace()
+        }
+
+```
