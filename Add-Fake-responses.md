@@ -3,10 +3,16 @@ It supports both **Gql** response And **Rest** response. You have their respecti
 **Add Fake REST response**
 
 `class Name: AddRestResponseActivity.kt`
+
 1. From the main screen of this library. Go to menu choose `add Rest record`
-[options]
+
+![OptionsScreen](https://github.com/rahul-lohra/GqlDeveloperApp/blob/master/pics/options_home.png "Options screen")
+
 2. From the Add Rest Response Ui. Fill all the details and hit save. Done !!
-[empty][filled]
+
+![empty](https://github.com/rahul-lohra/GqlDeveloperApp/blob/master/pics/add_rest_api_empty.png "Options screen) 
+
+![filled](https://github.com/rahul-lohra/GqlDeveloperApp/blob/master/pics/add_rest_api_filled.png "Options screen)
 
 **Add Fake Gql response**
 
